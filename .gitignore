@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+Online_Retail.xlsx
+online_retail_raw.csv
+online_retail_cleaned.csv
